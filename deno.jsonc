@@ -1,0 +1,10 @@
+{
+    "lint": {
+        "include": ["/src/"]
+    },
+    "fmt": {
+        "include": ["/src/"],
+        "semiColons": false,
+        "singleQuote": true
+    }
+}

@@ -1,0 +1,39 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #0f0f0f;
+  background-color: #f6f6f6;
+
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f6f6f6;
+    background-color: #2f2f2f;
+  }
+}
+
+nav a {
+  color: rgb(120, 193, 236); /* Example: set text color to blue */
+  text-decoration: none; /* Example: remove underline */
+  padding: 10px 15px; /* Example: add padding */
+  display: inline-block;
+}
+
+nav a:hover {
+  background-color: rgb(57, 91, 111); /* Example: change background on hover */
+}
